@@ -1,18 +1,61 @@
-# Challenge LiterAlura
-Challenge de la formación Backend de Alura Latam + Oracle
-<image src="https://aprende.goodneighbors.cl/wp-content/uploads/2022/02/ONE_logo_rgb-768x408.png" alt="Logo Alura Latam + Oracle">
-## 💻 Aplicación
-Esta aplicación permite consultar libros y autores a partir de la API de [Gutendex](https://gutendex.com/). La app cuenta con un menú con diferentes opciones para que el usuario pueda interactura. Cada libro que se consulta es almacenado en una base de datos local la cual guarda información del libro y del autor. Además se pueden realizar consultas a esta base de datos. 
-## ⚙️ Funciones de la aplicación
-![Captura de pantalla 2024-06-01 192917](https://github.com/NicoNZ12/LiterAlura/assets/135768377/421d89b4-076e-4c42-aac1-6f1f317ab08b)
+•LiterAlura
 
-![Captura de pantalla 2024-06-01 193131](https://github.com/NicoNZ12/LiterAlura/assets/135768377/73cca7fb-e04b-4e63-8a4e-20f997acb0ff)
+Aplicación desarrollada en Java utilizando Spring Boot que permite consultar información de libros desde una API externa y almacenarlos en una base de datos PostgreSQL.
 
-![Captura de pantalla 2024-06-01 193310](https://github.com/NicoNZ12/LiterAlura/assets/135768377/d29e2e85-ef42-4cb0-a3de-246b1e86b05d)
+• Tecnologías utilizadas
 
-![Captura de pantalla 2024-06-01 193411](https://github.com/NicoNZ12/LiterAlura/assets/135768377/0fd4754a-2d98-4b7a-bf0f-53527b52a6d0)
-## 👨‍💻 Tecnologías utilizadas
-- Java
-- Spring Boot
-- Spring Data JPA
-- PostgreSQL
+Java 17
+
+Spring Boot
+
+Spring Data JPA
+
+PostgreSQL
+
+Maven
+
+API Gutendex
+
+Jackson (procesamiento JSON)
+
+• Funcionalidades
+
+La aplicación permite:
+
+Buscar libros por título
+
+Registrar libros en la base de datos
+
+Listar libros registrados
+
+Listar autores
+
+Listar autores vivos en determinado año
+
+Listar libros por idioma
+
+Base de datos
+
+La aplicación utiliza PostgreSQL para almacenar:
+
+libros
+
+autores
+
+idiomas
+
+información de publicación
+
+• Cómo ejecutar el proyecto
+
+Clonar el repositorio
+
+git clone https://github.com/TUUSUARIO/literalura.git
+
+Configurar la base de datos PostgreSQL.
+
+Configurar las variables en application.properties.
+
+Ejecutar el proyecto con Maven:
+
+mvn spring-boot:run
